@@ -1,0 +1,1 @@
+- [Personal website project context](project_personal_site.md) — design system, section structure, placeholder content pattern, and "for agents" rationale
